@@ -1,6 +1,6 @@
 cask "rackglance" do
-  version "0.4.0"
-  sha256 "bc44eeb9a437a3478b936fc75b7b6727c68e157683cef201d1d28df209be4240"
+  version "0.4.1"
+  sha256 "63f7fed31e6c9841fbe0e1f2dc612c98e437ce6c44dfa5b0fb98a3e0938d51a6"
 
   url "https://github.com/mcpeixoto/RackGlance/releases/download/v#{version}/RackGlance-#{version}.dmg"
   name "RackGlance"
