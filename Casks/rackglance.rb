@@ -7,7 +7,7 @@ cask "rackglance" do
   desc "Menu bar monitor for your servers over plain SSH"
   homepage "https://github.com/mcpeixoto/RackGlance"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "RackGlance.app"
 
